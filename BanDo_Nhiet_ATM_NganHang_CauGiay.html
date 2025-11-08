@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_996762ac3aca921ec4113c79f5c00077 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_996762ac3aca921ec4113c79f5c00077" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_996762ac3aca921ec4113c79f5c00077 = L.map(
+                "map_996762ac3aca921ec4113c79f5c00077",
+                {
+                    center: [21.03092564252836, 105.78807635745396],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1a8592a388d583ad9a7bce348f4e18d5 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1a8592a388d583ad9a7bce348f4e18d5.addTo(map_996762ac3aca921ec4113c79f5c00077);
+        
+    
+            var heat_map_d03f594a0cc4b6e40c18418b9f4ff73a = L.heatLayer(
+                [[21.0349388, 105.7936392], [21.036692, 105.794295], [21.0400266, 105.7906043], [21.0402043, 105.7906108], [21.0349146, 105.7937118], [21.0349364, 105.7936781], [21.035616, 105.7916023], [21.035616, 105.7917454], [21.0354292, 105.7923355], [21.0291948, 105.77975], [21.0342365, 105.7956488], [21.0368494, 105.7939189], [21.0339501, 105.7962987], [21.0319722, 105.7834061], [21.0333105, 105.7886001], [21.0254904, 105.7872137], [21.0321349, 105.7991251], [21.032109, 105.7991521], [21.0409402, 105.7902558], [21.040546, 105.7827592], [21.0386612, 105.7826957], [21.0403315, 105.7853409], [21.0370817, 105.7837636], [21.0370638, 105.7837636], [21.0383755, 105.7824876], [21.032637, 105.7882816], [21.0321263, 105.7887185], [21.0285162, 105.7823186], [21.0308702, 105.7826822], [21.0197188, 105.7847469], [21.0313899, 105.7801546], [21.0331546, 105.7885124], [21.030206, 105.785989], [21.0412658, 105.7860903], [21.0202987, 105.7814646], [21.0338786, 105.7961075], [21.0347959, 105.7951581], [21.0386996, 105.7921918], [21.031385, 105.781951], [21.0333815, 105.788673], [21.0305889, 105.7874925], [21.0331593, 105.7885075], [21.0310946, 105.7801647], [21.0320897, 105.7882144], [21.0323801, 105.7883351], [21.0307753, 105.7856019], [21.0319395, 105.788732], [21.0350814, 105.7894187], [21.034448, 105.7963348], [21.0349084, 105.7936892], [21.031169, 105.799989], [21.0258712, 105.78798], [21.0324075, 105.7888379], [21.0299459, 105.7862976], [21.0302106, 105.7859691], [21.020312, 105.7814553]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 13,
+  "radius": 15,
+  "blur": 25,
+}
+            );
+        
+    
+            heat_map_d03f594a0cc4b6e40c18418b9f4ff73a.addTo(map_996762ac3aca921ec4113c79f5c00077);
+        
+    
+        function geo_json_57d82e5ea4fbe7425ac6f34da1843752_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "red", "fillColor": "transparent", "fillOpacity": 0.1, "weight": 3};
+            }
+        }
+
+        function geo_json_57d82e5ea4fbe7425ac6f34da1843752_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_57d82e5ea4fbe7425ac6f34da1843752 = L.geoJson(null, {
+                onEachFeature: geo_json_57d82e5ea4fbe7425ac6f34da1843752_onEachFeature,
+            
+                style: geo_json_57d82e5ea4fbe7425ac6f34da1843752_styler,
+            ...{
+}
+        });
+
+        function geo_json_57d82e5ea4fbe7425ac6f34da1843752_add (data) {
+            geo_json_57d82e5ea4fbe7425ac6f34da1843752
+                .addData(data);
+        }
+            geo_json_57d82e5ea4fbe7425ac6f34da1843752_add({"bbox": [105.7786326, 21.0176697, 105.8013534, 21.0418452], "features": [{"bbox": [105.7786326, 21.0176697, 105.8013534, 21.0418452], "geometry": {"coordinates": [[[105.7786326, 21.0245565], [105.7787077, 21.0236351], [105.7788365, 21.022874], [105.7790832, 21.0220628], [105.7794051, 21.0212817], [105.7798879, 21.0204905], [105.7804673, 21.0197194], [105.7822037, 21.0176697], [105.784204, 21.0190776], [105.7900697, 21.0232672], [105.7925613, 21.0250644], [105.793885, 21.0260158], [105.7942176, 21.0260753], [105.7976476, 21.0249094], [105.797701, 21.0251591], [105.7981656, 21.0265077], [105.7982838, 21.0267219], [105.7983286, 21.0268031], [105.7986025, 21.0271271], [105.7996397, 21.0282599], [105.8004068, 21.0291126], [105.8013534, 21.0302334], [105.8006044, 21.030813], [105.7995718, 21.0317769], [105.7981326, 21.0332112], [105.7973765, 21.033955], [105.7976529, 21.0355335], [105.7977644, 21.0364924], [105.7977528, 21.0375392], [105.7976838, 21.0390337], [105.7960137, 21.0388844], [105.7956182, 21.0392807], [105.7947014, 21.0393052], [105.7947095, 21.0377192], [105.7937663, 21.0377419], [105.7905004, 21.0403297], [105.7905006, 21.0404942], [105.7905008, 21.0407558], [105.7904806, 21.0412973], [105.7904551, 21.0414298], [105.7904034, 21.0416374], [105.7895166, 21.0416365], [105.7861868, 21.0416331], [105.7810068, 21.0418452], [105.7808771, 21.0398064], [105.7805985, 21.0368654], [105.7805736, 21.0366027], [105.7798595, 21.0323643], [105.7797453, 21.0316332], [105.7787077, 21.0255679], [105.7786326, 21.0245565]]], "type": "Polygon"}, "id": "0", "properties": {"addresstype": "suburb", "bbox_east": 105.8013534, "bbox_north": 21.0418452, "bbox_south": 21.0176697, "bbox_west": 105.7786326, "class": "boundary", "display_name": "Cau Giay Ward, H\u00e0 N\u1ed9i, Vietnam", "importance": 0.42633702479659524, "lat": 21.0310271, "lon": 105.7881335, "name": "Cau Giay Ward", "osm_id": 19335053, "osm_type": "relation", "place_id": 414717744, "place_rank": 12, "type": "administrative"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_57d82e5ea4fbe7425ac6f34da1843752.addTo(map_996762ac3aca921ec4113c79f5c00077);
+        
+    
+            L.control.fullscreen(
+                {
+  "position": "topleft",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_996762ac3aca921ec4113c79f5c00077);
+        
+    
+            tile_layer_1a8592a388d583ad9a7bce348f4e18d5.addTo(map_996762ac3aca921ec4113c79f5c00077);
+        
+    
+            heat_map_d03f594a0cc4b6e40c18418b9f4ff73a.addTo(map_996762ac3aca921ec4113c79f5c00077);
+        
+    
+            geo_json_57d82e5ea4fbe7425ac6f34da1843752.addTo(map_996762ac3aca921ec4113c79f5c00077);
+        
+</script>
+</html>

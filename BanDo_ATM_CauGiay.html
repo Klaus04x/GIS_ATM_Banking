@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f1f4edbba2209d4a181b5c3a5a89d394 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-locatecontrol/0.66.2/L.Control.Locate.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-locatecontrol/0.66.2/L.Control.Locate.min.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f1f4edbba2209d4a181b5c3a5a89d394" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f1f4edbba2209d4a181b5c3a5a89d394 = L.map(
+                "map_f1f4edbba2209d4a181b5c3a5a89d394",
+                {
+                    center: [21.03092564252836, 105.78807635745396],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_948a7a6bccbca11d1a1d7c1acb04db31 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_948a7a6bccbca11d1a1d7c1acb04db31.addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+        function geo_json_1a9be0e02bce449c2569bcb54f1049db_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "red", "fillColor": "transparent", "fillOpacity": 0.1, "weight": 3};
+            }
+        }
+
+        function geo_json_1a9be0e02bce449c2569bcb54f1049db_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_1a9be0e02bce449c2569bcb54f1049db = L.geoJson(null, {
+                onEachFeature: geo_json_1a9be0e02bce449c2569bcb54f1049db_onEachFeature,
+            
+                style: geo_json_1a9be0e02bce449c2569bcb54f1049db_styler,
+            ...{
+}
+        });
+
+        function geo_json_1a9be0e02bce449c2569bcb54f1049db_add (data) {
+            geo_json_1a9be0e02bce449c2569bcb54f1049db
+                .addData(data);
+        }
+            geo_json_1a9be0e02bce449c2569bcb54f1049db_add({"bbox": [105.7786326, 21.0176697, 105.8013534, 21.0418452], "features": [{"bbox": [105.7786326, 21.0176697, 105.8013534, 21.0418452], "geometry": {"coordinates": [[[105.7786326, 21.0245565], [105.7787077, 21.0236351], [105.7788365, 21.022874], [105.7790832, 21.0220628], [105.7794051, 21.0212817], [105.7798879, 21.0204905], [105.7804673, 21.0197194], [105.7822037, 21.0176697], [105.784204, 21.0190776], [105.7900697, 21.0232672], [105.7925613, 21.0250644], [105.793885, 21.0260158], [105.7942176, 21.0260753], [105.7976476, 21.0249094], [105.797701, 21.0251591], [105.7981656, 21.0265077], [105.7982838, 21.0267219], [105.7983286, 21.0268031], [105.7986025, 21.0271271], [105.7996397, 21.0282599], [105.8004068, 21.0291126], [105.8013534, 21.0302334], [105.8006044, 21.030813], [105.7995718, 21.0317769], [105.7981326, 21.0332112], [105.7973765, 21.033955], [105.7976529, 21.0355335], [105.7977644, 21.0364924], [105.7977528, 21.0375392], [105.7976838, 21.0390337], [105.7960137, 21.0388844], [105.7956182, 21.0392807], [105.7947014, 21.0393052], [105.7947095, 21.0377192], [105.7937663, 21.0377419], [105.7905004, 21.0403297], [105.7905006, 21.0404942], [105.7905008, 21.0407558], [105.7904806, 21.0412973], [105.7904551, 21.0414298], [105.7904034, 21.0416374], [105.7895166, 21.0416365], [105.7861868, 21.0416331], [105.7810068, 21.0418452], [105.7808771, 21.0398064], [105.7805985, 21.0368654], [105.7805736, 21.0366027], [105.7798595, 21.0323643], [105.7797453, 21.0316332], [105.7787077, 21.0255679], [105.7786326, 21.0245565]]], "type": "Polygon"}, "id": "0", "properties": {"addresstype": "suburb", "bbox_east": 105.8013534, "bbox_north": 21.0418452, "bbox_south": 21.0176697, "bbox_west": 105.7786326, "class": "boundary", "display_name": "Cau Giay Ward, H\u00e0 N\u1ed9i, Vietnam", "importance": 0.42633702479659524, "lat": 21.0310271, "lon": 105.7881335, "name": "Cau Giay Ward", "osm_id": 19335053, "osm_type": "relation", "place_id": 414717744, "place_rank": 12, "type": "administrative"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_1a9be0e02bce449c2569bcb54f1049db.addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var marker_f61a53a8e19d816925791146f00ed871 = L.marker(
+                [21.0349388, 105.7936392],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_aa7b8b71fd0fef4fedb9922a08eeb87a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_587d85beda99df0ab8aa283cf12e3ade = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6b13c83b9b2e7c22f6bb13a82ea7c0b9 = $(`<div id="html_6b13c83b9b2e7c22f6bb13a82ea7c0b9" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Vietcombank<br>             <b>Tọa độ:</b> 21.03494, 105.79364         </div>         </div>`)[0];
+                popup_587d85beda99df0ab8aa283cf12e3ade.setContent(html_6b13c83b9b2e7c22f6bb13a82ea7c0b9);
+            
+        
+
+        marker_f61a53a8e19d816925791146f00ed871.bindPopup(popup_587d85beda99df0ab8aa283cf12e3ade)
+        ;
+
+        
+    
+    
+            marker_f61a53a8e19d816925791146f00ed871.bindTooltip(
+                `<div>
+                     ATM Vietcombank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f61a53a8e19d816925791146f00ed871.setIcon(icon_aa7b8b71fd0fef4fedb9922a08eeb87a);
+            
+    
+            var marker_1f980f38f0432488b272d62196a1e7d0 = L.marker(
+                [21.036692, 105.794295],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_6f28585e7e550889051478945d24b924 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fbcda8b9f70fccd3f6250202489a5f70 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_77e323555488b1a3f5c01d28e048485f = $(`<div id="html_77e323555488b1a3f5c01d28e048485f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VIB<br>             <b>Tọa độ:</b> 21.03669, 105.79430         </div>         </div>`)[0];
+                popup_fbcda8b9f70fccd3f6250202489a5f70.setContent(html_77e323555488b1a3f5c01d28e048485f);
+            
+        
+
+        marker_1f980f38f0432488b272d62196a1e7d0.bindPopup(popup_fbcda8b9f70fccd3f6250202489a5f70)
+        ;
+
+        
+    
+    
+            marker_1f980f38f0432488b272d62196a1e7d0.bindTooltip(
+                `<div>
+                     ATM VIB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1f980f38f0432488b272d62196a1e7d0.setIcon(icon_6f28585e7e550889051478945d24b924);
+            
+    
+            var marker_f80e2714c15a398760292fde4c06e840 = L.marker(
+                [21.0400266, 105.7906043],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_4bcea2c1d93b20d62377240af1ed95a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f98e3ea63324bcb2889b39f0a164638 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_eb8cc60bb877c11598c7e253b4b97a3b = $(`<div id="html_eb8cc60bb877c11598c7e253b4b97a3b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> ANZ<br>             <b>Tọa độ:</b> 21.04003, 105.79060         </div>         </div>`)[0];
+                popup_3f98e3ea63324bcb2889b39f0a164638.setContent(html_eb8cc60bb877c11598c7e253b4b97a3b);
+            
+        
+
+        marker_f80e2714c15a398760292fde4c06e840.bindPopup(popup_3f98e3ea63324bcb2889b39f0a164638)
+        ;
+
+        
+    
+    
+            marker_f80e2714c15a398760292fde4c06e840.bindTooltip(
+                `<div>
+                     ATM ANZ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f80e2714c15a398760292fde4c06e840.setIcon(icon_4bcea2c1d93b20d62377240af1ed95a1);
+            
+    
+            var marker_f9464ac7a2dd71c130b544a868c1a4d3 = L.marker(
+                [21.0402043, 105.7906108],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_0c0f88db1033b9aa454c93eebfe645b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4fc4f52d686d66eb5c150941d0861a0d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3884a5c51797a77c94d9800495299b05 = $(`<div id="html_3884a5c51797a77c94d9800495299b05" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> MHB<br>             <b>Tọa độ:</b> 21.04020, 105.79061         </div>         </div>`)[0];
+                popup_4fc4f52d686d66eb5c150941d0861a0d.setContent(html_3884a5c51797a77c94d9800495299b05);
+            
+        
+
+        marker_f9464ac7a2dd71c130b544a868c1a4d3.bindPopup(popup_4fc4f52d686d66eb5c150941d0861a0d)
+        ;
+
+        
+    
+    
+            marker_f9464ac7a2dd71c130b544a868c1a4d3.bindTooltip(
+                `<div>
+                     ATM MHB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9464ac7a2dd71c130b544a868c1a4d3.setIcon(icon_0c0f88db1033b9aa454c93eebfe645b6);
+            
+    
+            var marker_af64a16363a7a461d84481e09f4f0021 = L.marker(
+                [21.0349146, 105.7937118],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_3bee57b42150e96e6134afdb216d35ed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_069925b03aa76aa935f4e4c1582af41e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_08661094af6f725faaec56002b3179f5 = $(`<div id="html_08661094af6f725faaec56002b3179f5" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VIB<br>             <b>Tọa độ:</b> 21.03491, 105.79371         </div>         </div>`)[0];
+                popup_069925b03aa76aa935f4e4c1582af41e.setContent(html_08661094af6f725faaec56002b3179f5);
+            
+        
+
+        marker_af64a16363a7a461d84481e09f4f0021.bindPopup(popup_069925b03aa76aa935f4e4c1582af41e)
+        ;
+
+        
+    
+    
+            marker_af64a16363a7a461d84481e09f4f0021.bindTooltip(
+                `<div>
+                     ATM VIB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_af64a16363a7a461d84481e09f4f0021.setIcon(icon_3bee57b42150e96e6134afdb216d35ed);
+            
+    
+            var marker_c440c77d3b6af6b0db160dc490961c4a = L.marker(
+                [21.0349364, 105.7936781],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_c39a4233d045d94553e52dfdfc2895fe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0c4e2224699acf4f3528b738fa33d733 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_347c0fef2c7db54e732cede16a03f932 = $(`<div id="html_347c0fef2c7db54e732cede16a03f932" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> HSBC<br>             <b>Tọa độ:</b> 21.03494, 105.79368         </div>         </div>`)[0];
+                popup_0c4e2224699acf4f3528b738fa33d733.setContent(html_347c0fef2c7db54e732cede16a03f932);
+            
+        
+
+        marker_c440c77d3b6af6b0db160dc490961c4a.bindPopup(popup_0c4e2224699acf4f3528b738fa33d733)
+        ;
+
+        
+    
+    
+            marker_c440c77d3b6af6b0db160dc490961c4a.bindTooltip(
+                `<div>
+                     ATM HSBC
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c440c77d3b6af6b0db160dc490961c4a.setIcon(icon_c39a4233d045d94553e52dfdfc2895fe);
+            
+    
+            var marker_517449ac1488a5eee86dfc047094ed05 = L.marker(
+                [21.035616, 105.7916023],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_d4b0ba6aaa451ed611a9f37ea6f09389 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90ce71bf5691cacdb782bb2450df7f05 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4d921b7c1d738f5b05b25b55ad59253d = $(`<div id="html_4d921b7c1d738f5b05b25b55ad59253d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03562, 105.79160         </div>         </div>`)[0];
+                popup_90ce71bf5691cacdb782bb2450df7f05.setContent(html_4d921b7c1d738f5b05b25b55ad59253d);
+            
+        
+
+        marker_517449ac1488a5eee86dfc047094ed05.bindPopup(popup_90ce71bf5691cacdb782bb2450df7f05)
+        ;
+
+        
+    
+    
+            marker_517449ac1488a5eee86dfc047094ed05.bindTooltip(
+                `<div>
+                     ATM BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_517449ac1488a5eee86dfc047094ed05.setIcon(icon_d4b0ba6aaa451ed611a9f37ea6f09389);
+            
+    
+            var marker_0ed873f9e5dbca8994925ecdb670982b = L.marker(
+                [21.035616, 105.7917454],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_d318a7803342ed166a3007f98c3b7e2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c0022111b2c05ae7ad5eb1841604399 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_241877c15bdb8639e851e39f9fee09b5 = $(`<div id="html_241877c15bdb8639e851e39f9fee09b5" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> MB Bank<br>             <b>Tọa độ:</b> 21.03562, 105.79175         </div>         </div>`)[0];
+                popup_1c0022111b2c05ae7ad5eb1841604399.setContent(html_241877c15bdb8639e851e39f9fee09b5);
+            
+        
+
+        marker_0ed873f9e5dbca8994925ecdb670982b.bindPopup(popup_1c0022111b2c05ae7ad5eb1841604399)
+        ;
+
+        
+    
+    
+            marker_0ed873f9e5dbca8994925ecdb670982b.bindTooltip(
+                `<div>
+                     ATM MB Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0ed873f9e5dbca8994925ecdb670982b.setIcon(icon_d318a7803342ed166a3007f98c3b7e2a);
+            
+    
+            var marker_5d0175190246dd23205884f40e4cbc19 = L.marker(
+                [21.0354292, 105.7923355],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_0c3029744c84a89405e45700706ff9c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9f93b5a26ee4447b64c92d9bee5716e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1909b5e0ce489a44c5ea195e18b6bac0 = $(`<div id="html_1909b5e0ce489a44c5ea195e18b6bac0" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Techcombank<br>             <b>Tọa độ:</b> 21.03543, 105.79234         </div>         </div>`)[0];
+                popup_c9f93b5a26ee4447b64c92d9bee5716e.setContent(html_1909b5e0ce489a44c5ea195e18b6bac0);
+            
+        
+
+        marker_5d0175190246dd23205884f40e4cbc19.bindPopup(popup_c9f93b5a26ee4447b64c92d9bee5716e)
+        ;
+
+        
+    
+    
+            marker_5d0175190246dd23205884f40e4cbc19.bindTooltip(
+                `<div>
+                     ATM Techcombank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5d0175190246dd23205884f40e4cbc19.setIcon(icon_0c3029744c84a89405e45700706ff9c4);
+            
+    
+            var marker_03219399b4758d45ece750f5a487ed37 = L.marker(
+                [21.0291948, 105.77975],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_faaf61b418604da2ff6ac84dc59e7ea9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18c3b3831ca5ba1c7b0a3d492e55c563 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_938f4ff646300aa421ab688531bdc9fe = $(`<div id="html_938f4ff646300aa421ab688531bdc9fe" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Vietcombank<br>             <b>Tọa độ:</b> 21.02919, 105.77975         </div>         </div>`)[0];
+                popup_18c3b3831ca5ba1c7b0a3d492e55c563.setContent(html_938f4ff646300aa421ab688531bdc9fe);
+            
+        
+
+        marker_03219399b4758d45ece750f5a487ed37.bindPopup(popup_18c3b3831ca5ba1c7b0a3d492e55c563)
+        ;
+
+        
+    
+    
+            marker_03219399b4758d45ece750f5a487ed37.bindTooltip(
+                `<div>
+                     ATM Vietcombank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_03219399b4758d45ece750f5a487ed37.setIcon(icon_faaf61b418604da2ff6ac84dc59e7ea9);
+            
+    
+            var marker_ae27e6546f0b4c5f2e571ba7e648b2db = L.marker(
+                [21.0342365, 105.7956488],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_7bc4f20609be802cef320444470424d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8039563e5d829257e4fca1ecaca8f200 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_89de39fb28628c4e399de72f680e3bfa = $(`<div id="html_89de39fb28628c4e399de72f680e3bfa" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03424, 105.79565         </div>         </div>`)[0];
+                popup_8039563e5d829257e4fca1ecaca8f200.setContent(html_89de39fb28628c4e399de72f680e3bfa);
+            
+        
+
+        marker_ae27e6546f0b4c5f2e571ba7e648b2db.bindPopup(popup_8039563e5d829257e4fca1ecaca8f200)
+        ;
+
+        
+    
+    
+            marker_ae27e6546f0b4c5f2e571ba7e648b2db.bindTooltip(
+                `<div>
+                     ATM BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ae27e6546f0b4c5f2e571ba7e648b2db.setIcon(icon_7bc4f20609be802cef320444470424d3);
+            
+    
+            var marker_cf47220e1a22b95ff7c22c10f5fe5702 = L.marker(
+                [21.0368494, 105.7939189],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_dbfdbc50c9175625d58fa8706a11974f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_57ff17306f480935f18db17bf6f5a39f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_92f53652b5021b9378500d6a00736c00 = $(`<div id="html_92f53652b5021b9378500d6a00736c00" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03685, 105.79392         </div>         </div>`)[0];
+                popup_57ff17306f480935f18db17bf6f5a39f.setContent(html_92f53652b5021b9378500d6a00736c00);
+            
+        
+
+        marker_cf47220e1a22b95ff7c22c10f5fe5702.bindPopup(popup_57ff17306f480935f18db17bf6f5a39f)
+        ;
+
+        
+    
+    
+            marker_cf47220e1a22b95ff7c22c10f5fe5702.bindTooltip(
+                `<div>
+                     ATM BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cf47220e1a22b95ff7c22c10f5fe5702.setIcon(icon_dbfdbc50c9175625d58fa8706a11974f);
+            
+    
+            var marker_5a3c6b16c394ad2e2b5018020d55e5cb = L.marker(
+                [21.0339501, 105.7962987],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_a1f6852cec56d45ee42264ff9d90f3e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_375459713625de9827867a220937635d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e7226ac2145ea178576fe53a5bc3b3e0 = $(`<div id="html_e7226ac2145ea178576fe53a5bc3b3e0" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03395, 105.79630         </div>         </div>`)[0];
+                popup_375459713625de9827867a220937635d.setContent(html_e7226ac2145ea178576fe53a5bc3b3e0);
+            
+        
+
+        marker_5a3c6b16c394ad2e2b5018020d55e5cb.bindPopup(popup_375459713625de9827867a220937635d)
+        ;
+
+        
+    
+    
+            marker_5a3c6b16c394ad2e2b5018020d55e5cb.bindTooltip(
+                `<div>
+                     ATM BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5a3c6b16c394ad2e2b5018020d55e5cb.setIcon(icon_a1f6852cec56d45ee42264ff9d90f3e8);
+            
+    
+            var marker_27f98f4e1b127c4aafff21cbd324b202 = L.marker(
+                [21.0319722, 105.7834061],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_9c609f4c4f44104a66c547e2ec15e8ac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6e71162fb7c66cf7c937542be91f9d09 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8f7e51ecda2af946b01e0636c4c71846 = $(`<div id="html_8f7e51ecda2af946b01e0636c4c71846" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Không rõ<br>             <b>Tọa độ:</b> 21.03197, 105.78341         </div>         </div>`)[0];
+                popup_6e71162fb7c66cf7c937542be91f9d09.setContent(html_8f7e51ecda2af946b01e0636c4c71846);
+            
+        
+
+        marker_27f98f4e1b127c4aafff21cbd324b202.bindPopup(popup_6e71162fb7c66cf7c937542be91f9d09)
+        ;
+
+        
+    
+    
+            marker_27f98f4e1b127c4aafff21cbd324b202.bindTooltip(
+                `<div>
+                     ATM Không rõ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_27f98f4e1b127c4aafff21cbd324b202.setIcon(icon_9c609f4c4f44104a66c547e2ec15e8ac);
+            
+    
+            var marker_04b60a392c982f928c930992883db709 = L.marker(
+                [21.0333105, 105.7886001],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_0fc94b378b240a5d4744ba28338a5ae7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5d8e096f20c4816058302af0312e541 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c4fd695d8e700508413a509e4582c317 = $(`<div id="html_c4fd695d8e700508413a509e4582c317" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Agribank<br>             <b>Tọa độ:</b> 21.03331, 105.78860         </div>         </div>`)[0];
+                popup_b5d8e096f20c4816058302af0312e541.setContent(html_c4fd695d8e700508413a509e4582c317);
+            
+        
+
+        marker_04b60a392c982f928c930992883db709.bindPopup(popup_b5d8e096f20c4816058302af0312e541)
+        ;
+
+        
+    
+    
+            marker_04b60a392c982f928c930992883db709.bindTooltip(
+                `<div>
+                     ATM Agribank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_04b60a392c982f928c930992883db709.setIcon(icon_0fc94b378b240a5d4744ba28338a5ae7);
+            
+    
+            var marker_95bde81b17dcebdfbc621784d578fb0e = L.marker(
+                [21.0254904, 105.7872137],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_04fc946edfcc5ef8bede9e30cbd00788 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8d841042edede29e328bf0f18b0a8f33 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1d1005215c115608d868cb02616d5741 = $(`<div id="html_1d1005215c115608d868cb02616d5741" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Vietcombank<br>             <b>Tọa độ:</b> 21.02549, 105.78721         </div>         </div>`)[0];
+                popup_8d841042edede29e328bf0f18b0a8f33.setContent(html_1d1005215c115608d868cb02616d5741);
+            
+        
+
+        marker_95bde81b17dcebdfbc621784d578fb0e.bindPopup(popup_8d841042edede29e328bf0f18b0a8f33)
+        ;
+
+        
+    
+    
+            marker_95bde81b17dcebdfbc621784d578fb0e.bindTooltip(
+                `<div>
+                     ATM Vietcombank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_95bde81b17dcebdfbc621784d578fb0e.setIcon(icon_04fc946edfcc5ef8bede9e30cbd00788);
+            
+    
+            var marker_237116b547a668acff347252fefcea4f = L.marker(
+                [21.0321349, 105.7991251],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_9aadf4a05d51c7e2566d2d5e1d48fefb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd6a3503032def3b67233f0bfd8ed5ed = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_df7bc9164499c8e0637fd3623b07b309 = $(`<div id="html_df7bc9164499c8e0637fd3623b07b309" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Agribank<br>             <b>Tọa độ:</b> 21.03213, 105.79913         </div>         </div>`)[0];
+                popup_fd6a3503032def3b67233f0bfd8ed5ed.setContent(html_df7bc9164499c8e0637fd3623b07b309);
+            
+        
+
+        marker_237116b547a668acff347252fefcea4f.bindPopup(popup_fd6a3503032def3b67233f0bfd8ed5ed)
+        ;
+
+        
+    
+    
+            marker_237116b547a668acff347252fefcea4f.bindTooltip(
+                `<div>
+                     ATM Agribank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_237116b547a668acff347252fefcea4f.setIcon(icon_9aadf4a05d51c7e2566d2d5e1d48fefb);
+            
+    
+            var marker_663c49bc42a18ec9b009ff53e8d8c3fd = L.marker(
+                [21.032109, 105.7991521],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_4b132023c3e44eac564c52119dd8f157 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_63c1f053c517617f5e0c61c681bc90fb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_109d29964f5132455d91cf956a3278be = $(`<div id="html_109d29964f5132455d91cf956a3278be" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> MB Bank<br>             <b>Tọa độ:</b> 21.03211, 105.79915         </div>         </div>`)[0];
+                popup_63c1f053c517617f5e0c61c681bc90fb.setContent(html_109d29964f5132455d91cf956a3278be);
+            
+        
+
+        marker_663c49bc42a18ec9b009ff53e8d8c3fd.bindPopup(popup_63c1f053c517617f5e0c61c681bc90fb)
+        ;
+
+        
+    
+    
+            marker_663c49bc42a18ec9b009ff53e8d8c3fd.bindTooltip(
+                `<div>
+                     ATM MB Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_663c49bc42a18ec9b009ff53e8d8c3fd.setIcon(icon_4b132023c3e44eac564c52119dd8f157);
+            
+    
+            var marker_bc6ecb7a157ef15d8d58dc51681db4b1 = L.marker(
+                [21.0409402, 105.7902558],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_3b8c459cf8c8955ef48516934a0b2026 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4318cd6ccdac4af7e684a687efc6b98d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ae9e1cfddac30bf4b1fe4042ccb2bea8 = $(`<div id="html_ae9e1cfddac30bf4b1fe4042ccb2bea8" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VIB<br>             <b>Tọa độ:</b> 21.04094, 105.79026         </div>         </div>`)[0];
+                popup_4318cd6ccdac4af7e684a687efc6b98d.setContent(html_ae9e1cfddac30bf4b1fe4042ccb2bea8);
+            
+        
+
+        marker_bc6ecb7a157ef15d8d58dc51681db4b1.bindPopup(popup_4318cd6ccdac4af7e684a687efc6b98d)
+        ;
+
+        
+    
+    
+            marker_bc6ecb7a157ef15d8d58dc51681db4b1.bindTooltip(
+                `<div>
+                     ATM VIB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bc6ecb7a157ef15d8d58dc51681db4b1.setIcon(icon_3b8c459cf8c8955ef48516934a0b2026);
+            
+    
+            var marker_98dee87a245f57f253dbe83432e3e255 = L.marker(
+                [21.040546, 105.7827592],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_d7df81f0df4158123361eb859e20d25a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_acf82eb27d3378e47ab718914f10702e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a269ba133d463aae40d7edc91ec6bc4d = $(`<div id="html_a269ba133d463aae40d7edc91ec6bc4d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Agribank<br>             <b>Tọa độ:</b> 21.04055, 105.78276         </div>         </div>`)[0];
+                popup_acf82eb27d3378e47ab718914f10702e.setContent(html_a269ba133d463aae40d7edc91ec6bc4d);
+            
+        
+
+        marker_98dee87a245f57f253dbe83432e3e255.bindPopup(popup_acf82eb27d3378e47ab718914f10702e)
+        ;
+
+        
+    
+    
+            marker_98dee87a245f57f253dbe83432e3e255.bindTooltip(
+                `<div>
+                     ATM Agribank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_98dee87a245f57f253dbe83432e3e255.setIcon(icon_d7df81f0df4158123361eb859e20d25a);
+            
+    
+            var marker_202860b387cd1afd77b41e58f5580be0 = L.marker(
+                [21.0386612, 105.7826957],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_18ca5a5e0ca7509ae14c85021b550318 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7439ea786b40f4275305c6a9996a1fe0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3b801f96d755868de260c48202ebfa47 = $(`<div id="html_3b801f96d755868de260c48202ebfa47" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03866, 105.78270         </div>         </div>`)[0];
+                popup_7439ea786b40f4275305c6a9996a1fe0.setContent(html_3b801f96d755868de260c48202ebfa47);
+            
+        
+
+        marker_202860b387cd1afd77b41e58f5580be0.bindPopup(popup_7439ea786b40f4275305c6a9996a1fe0)
+        ;
+
+        
+    
+    
+            marker_202860b387cd1afd77b41e58f5580be0.bindTooltip(
+                `<div>
+                     ATM BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_202860b387cd1afd77b41e58f5580be0.setIcon(icon_18ca5a5e0ca7509ae14c85021b550318);
+            
+    
+            var marker_19f7554f7742cf9cd3f85b00f2f42ee8 = L.marker(
+                [21.0403315, 105.7853409],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_1b1cfc6f31667d21bf47ae259915f4e7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f5027d4c5ec0a5d60e6569d3ab6cbab = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_af519b26777603387375f170cc2b72be = $(`<div id="html_af519b26777603387375f170cc2b72be" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Agribank<br>             <b>Tọa độ:</b> 21.04033, 105.78534         </div>         </div>`)[0];
+                popup_0f5027d4c5ec0a5d60e6569d3ab6cbab.setContent(html_af519b26777603387375f170cc2b72be);
+            
+        
+
+        marker_19f7554f7742cf9cd3f85b00f2f42ee8.bindPopup(popup_0f5027d4c5ec0a5d60e6569d3ab6cbab)
+        ;
+
+        
+    
+    
+            marker_19f7554f7742cf9cd3f85b00f2f42ee8.bindTooltip(
+                `<div>
+                     ATM Agribank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_19f7554f7742cf9cd3f85b00f2f42ee8.setIcon(icon_1b1cfc6f31667d21bf47ae259915f4e7);
+            
+    
+            var marker_c2f6870dc114966ce8ba1524c2c75154 = L.marker(
+                [21.0370817, 105.7837636],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_75bd06983afd96a1ffead4d0bbe1fce1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf189b1b9d7d4ead8a8be08b9b3c5b04 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7fc548e69cdd49ce96b5691a7584e40c = $(`<div id="html_7fc548e69cdd49ce96b5691a7584e40c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03708, 105.78376         </div>         </div>`)[0];
+                popup_cf189b1b9d7d4ead8a8be08b9b3c5b04.setContent(html_7fc548e69cdd49ce96b5691a7584e40c);
+            
+        
+
+        marker_c2f6870dc114966ce8ba1524c2c75154.bindPopup(popup_cf189b1b9d7d4ead8a8be08b9b3c5b04)
+        ;
+
+        
+    
+    
+            marker_c2f6870dc114966ce8ba1524c2c75154.bindTooltip(
+                `<div>
+                     ATM BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c2f6870dc114966ce8ba1524c2c75154.setIcon(icon_75bd06983afd96a1ffead4d0bbe1fce1);
+            
+    
+            var marker_fb64d55e6e0130402633bbeb0a38915f = L.marker(
+                [21.0370638, 105.7837636],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_ecb94d0e98eeb3356b113139a7286e4f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0c7b03d212b13763a7832ef61eb47945 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c15b4f49ad8ceb320330b844cf438074 = $(`<div id="html_c15b4f49ad8ceb320330b844cf438074" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Agribank<br>             <b>Tọa độ:</b> 21.03706, 105.78376         </div>         </div>`)[0];
+                popup_0c7b03d212b13763a7832ef61eb47945.setContent(html_c15b4f49ad8ceb320330b844cf438074);
+            
+        
+
+        marker_fb64d55e6e0130402633bbeb0a38915f.bindPopup(popup_0c7b03d212b13763a7832ef61eb47945)
+        ;
+
+        
+    
+    
+            marker_fb64d55e6e0130402633bbeb0a38915f.bindTooltip(
+                `<div>
+                     ATM Agribank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb64d55e6e0130402633bbeb0a38915f.setIcon(icon_ecb94d0e98eeb3356b113139a7286e4f);
+            
+    
+            var marker_c0280363bbce6c140afecfb8c5cd969e = L.marker(
+                [21.0383755, 105.7824876],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_068e6176871db179cf1318a79b18a31a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8864feb6d2fbfdf710623e4b64ef5a18 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a4ffcd6bbce963b32ea3bd2d9d365cd9 = $(`<div id="html_a4ffcd6bbce963b32ea3bd2d9d365cd9" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> MB Bank<br>             <b>Tọa độ:</b> 21.03838, 105.78249         </div>         </div>`)[0];
+                popup_8864feb6d2fbfdf710623e4b64ef5a18.setContent(html_a4ffcd6bbce963b32ea3bd2d9d365cd9);
+            
+        
+
+        marker_c0280363bbce6c140afecfb8c5cd969e.bindPopup(popup_8864feb6d2fbfdf710623e4b64ef5a18)
+        ;
+
+        
+    
+    
+            marker_c0280363bbce6c140afecfb8c5cd969e.bindTooltip(
+                `<div>
+                     ATM MB Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c0280363bbce6c140afecfb8c5cd969e.setIcon(icon_068e6176871db179cf1318a79b18a31a);
+            
+    
+            var marker_534336532d2cc12b9f7945dc427ecf81 = L.marker(
+                [21.032637, 105.7882816],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_3df067471613a4e53f3be73a90f5b31e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93b0be5942904357f1938414a85d0c82 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_db01388aaba269272868efc394bb880c = $(`<div id="html_db01388aaba269272868efc394bb880c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Không rõ<br>             <b>Tọa độ:</b> 21.03264, 105.78828         </div>         </div>`)[0];
+                popup_93b0be5942904357f1938414a85d0c82.setContent(html_db01388aaba269272868efc394bb880c);
+            
+        
+
+        marker_534336532d2cc12b9f7945dc427ecf81.bindPopup(popup_93b0be5942904357f1938414a85d0c82)
+        ;
+
+        
+    
+    
+            marker_534336532d2cc12b9f7945dc427ecf81.bindTooltip(
+                `<div>
+                     ATM Không rõ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_534336532d2cc12b9f7945dc427ecf81.setIcon(icon_3df067471613a4e53f3be73a90f5b31e);
+            
+    
+            var marker_df11a69db253cd1eceddf43d5670ded9 = L.marker(
+                [21.0321263, 105.7887185],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_1ad4b813fdc3c17e142cfab930bd99eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_feb893cf41d04390421f587fe230d42e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d4be39aaf98095d029ee042a4fdeb768 = $(`<div id="html_d4be39aaf98095d029ee042a4fdeb768" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> MB Bank<br>             <b>Tọa độ:</b> 21.03213, 105.78872         </div>         </div>`)[0];
+                popup_feb893cf41d04390421f587fe230d42e.setContent(html_d4be39aaf98095d029ee042a4fdeb768);
+            
+        
+
+        marker_df11a69db253cd1eceddf43d5670ded9.bindPopup(popup_feb893cf41d04390421f587fe230d42e)
+        ;
+
+        
+    
+    
+            marker_df11a69db253cd1eceddf43d5670ded9.bindTooltip(
+                `<div>
+                     ATM MB Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df11a69db253cd1eceddf43d5670ded9.setIcon(icon_1ad4b813fdc3c17e142cfab930bd99eb);
+            
+    
+            var marker_63ef664127475ce9604cfd92dbb85a41 = L.marker(
+                [21.0285162, 105.7823186],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_511ce800cc16710c7d9bc5fd7862d4d6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1a313e34917ad535948028f107ba4d46 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4754a45f90708d40389a25b5aaf6a782 = $(`<div id="html_4754a45f90708d40389a25b5aaf6a782" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> TPBank<br>             <b>Tọa độ:</b> 21.02852, 105.78232         </div>         </div>`)[0];
+                popup_1a313e34917ad535948028f107ba4d46.setContent(html_4754a45f90708d40389a25b5aaf6a782);
+            
+        
+
+        marker_63ef664127475ce9604cfd92dbb85a41.bindPopup(popup_1a313e34917ad535948028f107ba4d46)
+        ;
+
+        
+    
+    
+            marker_63ef664127475ce9604cfd92dbb85a41.bindTooltip(
+                `<div>
+                     ATM TPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_63ef664127475ce9604cfd92dbb85a41.setIcon(icon_511ce800cc16710c7d9bc5fd7862d4d6);
+            
+    
+            var marker_ab8fda40a48225166f007e13e2059bfb = L.marker(
+                [21.0308702, 105.7826822],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_529327dbf93f9a82ff916e8c65757dc3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d63068cb48aa4ab99559c273b6d40b5c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_836d80b8e1b3bd1fedbe7c709ee6cf18 = $(`<div id="html_836d80b8e1b3bd1fedbe7c709ee6cf18" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> TPBank<br>             <b>Tọa độ:</b> 21.03087, 105.78268         </div>         </div>`)[0];
+                popup_d63068cb48aa4ab99559c273b6d40b5c.setContent(html_836d80b8e1b3bd1fedbe7c709ee6cf18);
+            
+        
+
+        marker_ab8fda40a48225166f007e13e2059bfb.bindPopup(popup_d63068cb48aa4ab99559c273b6d40b5c)
+        ;
+
+        
+    
+    
+            marker_ab8fda40a48225166f007e13e2059bfb.bindTooltip(
+                `<div>
+                     ATM TPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ab8fda40a48225166f007e13e2059bfb.setIcon(icon_529327dbf93f9a82ff916e8c65757dc3);
+            
+    
+            var marker_1b6ac51cae6a614fd9ec9c7272e22b92 = L.marker(
+                [21.0197188, 105.7847469],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_a5ce64ac928536055e4da44797b6ffac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6285ed7e15fe835ba51a9ba32cd1997f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a7a76c1fa92a72ab6af474387a133420 = $(`<div id="html_a7a76c1fa92a72ab6af474387a133420" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> TPBank<br>             <b>Tọa độ:</b> 21.01972, 105.78475         </div>         </div>`)[0];
+                popup_6285ed7e15fe835ba51a9ba32cd1997f.setContent(html_a7a76c1fa92a72ab6af474387a133420);
+            
+        
+
+        marker_1b6ac51cae6a614fd9ec9c7272e22b92.bindPopup(popup_6285ed7e15fe835ba51a9ba32cd1997f)
+        ;
+
+        
+    
+    
+            marker_1b6ac51cae6a614fd9ec9c7272e22b92.bindTooltip(
+                `<div>
+                     ATM TPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1b6ac51cae6a614fd9ec9c7272e22b92.setIcon(icon_a5ce64ac928536055e4da44797b6ffac);
+            
+    
+            var marker_a47c8312c9034cb04e1136cad00806a5 = L.marker(
+                [21.0313899, 105.7801546],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_e6f5802fa210711994a74d6315ddbbd5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_32d77e3a3d0058a5c61e4a3dc406ebbe = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4e2caccac89acc0ef5ff5bb513e2d986 = $(`<div id="html_4e2caccac89acc0ef5ff5bb513e2d986" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03139, 105.78015         </div>         </div>`)[0];
+                popup_32d77e3a3d0058a5c61e4a3dc406ebbe.setContent(html_4e2caccac89acc0ef5ff5bb513e2d986);
+            
+        
+
+        marker_a47c8312c9034cb04e1136cad00806a5.bindPopup(popup_32d77e3a3d0058a5c61e4a3dc406ebbe)
+        ;
+
+        
+    
+    
+            marker_a47c8312c9034cb04e1136cad00806a5.bindTooltip(
+                `<div>
+                     ATM BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a47c8312c9034cb04e1136cad00806a5.setIcon(icon_e6f5802fa210711994a74d6315ddbbd5);
+            
+    
+            var marker_bd04d817be5c1ff7236c84b9f77ae157 = L.marker(
+                [21.0331546, 105.7885124],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_8228b63173df6f6e0ad27fe257887f5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b929aebaf317e9e1c659a353e1fe45b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ebcc1a3a2b36b45f0882ba71d53a094f = $(`<div id="html_ebcc1a3a2b36b45f0882ba71d53a094f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VPBank<br>             <b>Tọa độ:</b> 21.03315, 105.78851         </div>         </div>`)[0];
+                popup_5b929aebaf317e9e1c659a353e1fe45b.setContent(html_ebcc1a3a2b36b45f0882ba71d53a094f);
+            
+        
+
+        marker_bd04d817be5c1ff7236c84b9f77ae157.bindPopup(popup_5b929aebaf317e9e1c659a353e1fe45b)
+        ;
+
+        
+    
+    
+            marker_bd04d817be5c1ff7236c84b9f77ae157.bindTooltip(
+                `<div>
+                     ATM VPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bd04d817be5c1ff7236c84b9f77ae157.setIcon(icon_8228b63173df6f6e0ad27fe257887f5a);
+            
+    
+            var marker_cd8d1a71609402986914007c80e3fbbb = L.marker(
+                [21.030206, 105.785989],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_99d15a2918011161f43eec2d67da7e5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02bb9c819dba59f4b4e45a631066db44 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f66b47ea038db1cef814ab89b3ed8af8 = $(`<div id="html_f66b47ea038db1cef814ab89b3ed8af8" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VPBank<br>             <b>Tọa độ:</b> 21.03021, 105.78599         </div>         </div>`)[0];
+                popup_02bb9c819dba59f4b4e45a631066db44.setContent(html_f66b47ea038db1cef814ab89b3ed8af8);
+            
+        
+
+        marker_cd8d1a71609402986914007c80e3fbbb.bindPopup(popup_02bb9c819dba59f4b4e45a631066db44)
+        ;
+
+        
+    
+    
+            marker_cd8d1a71609402986914007c80e3fbbb.bindTooltip(
+                `<div>
+                     ATM VPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cd8d1a71609402986914007c80e3fbbb.setIcon(icon_99d15a2918011161f43eec2d67da7e5b);
+            
+    
+            var marker_e5f9a166c47a49e1f392f967c08ec0dd = L.marker(
+                [21.0412658, 105.7860903],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_7bcf127c38a5b240f0a8023258059dfd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_12f65e367d50d96e9302062c998794d7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e672bf2088a7b2d07edb0f3d03991fd0 = $(`<div id="html_e672bf2088a7b2d07edb0f3d03991fd0" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> TPBank<br>             <b>Tọa độ:</b> 21.04127, 105.78609         </div>         </div>`)[0];
+                popup_12f65e367d50d96e9302062c998794d7.setContent(html_e672bf2088a7b2d07edb0f3d03991fd0);
+            
+        
+
+        marker_e5f9a166c47a49e1f392f967c08ec0dd.bindPopup(popup_12f65e367d50d96e9302062c998794d7)
+        ;
+
+        
+    
+    
+            marker_e5f9a166c47a49e1f392f967c08ec0dd.bindTooltip(
+                `<div>
+                     ATM TPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e5f9a166c47a49e1f392f967c08ec0dd.setIcon(icon_7bcf127c38a5b240f0a8023258059dfd);
+            
+    
+            var marker_b918f70ccf976a733d8a1877b14baacb = L.marker(
+                [21.0202987, 105.7814646],
+                {
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var icon_1f1fe43df9b2f6eda094cb63bd2a7c9b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "credit-card",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f37d58047bdbf40b6be64c98f6650f06 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_84d43bb5c1a6d70a2965024bcc5e3be5 = $(`<div id="html_84d43bb5c1a6d70a2965024bcc5e3be5" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #2E86C1; font-size: 14px;">🏧 ATM</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VPBank<br>             <b>Tọa độ:</b> 21.02030, 105.78146         </div>         </div>`)[0];
+                popup_f37d58047bdbf40b6be64c98f6650f06.setContent(html_84d43bb5c1a6d70a2965024bcc5e3be5);
+            
+        
+
+        marker_b918f70ccf976a733d8a1877b14baacb.bindPopup(popup_f37d58047bdbf40b6be64c98f6650f06)
+        ;
+
+        
+    
+    
+            marker_b918f70ccf976a733d8a1877b14baacb.bindTooltip(
+                `<div>
+                     ATM VPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b918f70ccf976a733d8a1877b14baacb.setIcon(icon_1f1fe43df9b2f6eda094cb63bd2a7c9b);
+            
+    
+            L.control.fullscreen(
+                {
+  "position": "topleft",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+        
+    
+            var locate_control_de47bc3dd5ac2a5ba2c0ad118b426d23 = L.control.locate(
+                {}
+            ).addTo(map_f1f4edbba2209d4a181b5c3a5a89d394);
+            
+        
+    
+            var measure_control_810934245f2bd726ccb74d0c904db388 = new L.Control.Measure(
+                {
+  "position": "topleft",
+  "primaryLengthUnit": "meters",
+  "secondaryLengthUnit": "miles",
+  "primaryAreaUnit": "sqmeters",
+  "secondaryAreaUnit": "acres",
+});
+            map_f1f4edbba2209d4a181b5c3a5a89d394.addControl(measure_control_810934245f2bd726ccb74d0c904db388);
+
+            // Workaround for using this plugin with Leaflet>=1.8.0
+            // https://github.com/ljagis/leaflet-measure/issues/171
+            L.Control.Measure.include({
+                _setCaptureMarkerIcon: function () {
+                    // disable autopan
+                    this._captureMarker.options.autoPanOnFocus = false;
+                    // default function
+                    this._captureMarker.setIcon(
+                        L.divIcon({
+                            iconSize: this._map.getSize().multiplyBy(2)
+                        })
+                    );
+                },
+            });
+
+        
+</script>
+</html>

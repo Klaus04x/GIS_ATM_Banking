@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_dc12af9099bd46beacf6cbef998dbe9f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-locatecontrol/0.66.2/L.Control.Locate.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-locatecontrol/0.66.2/L.Control.Locate.min.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_dc12af9099bd46beacf6cbef998dbe9f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_dc12af9099bd46beacf6cbef998dbe9f = L.map(
+                "map_dc12af9099bd46beacf6cbef998dbe9f",
+                {
+                    center: [21.03092564252836, 105.78807635745396],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_31a06d70936a38b12fe366d4bdad8981 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_31a06d70936a38b12fe366d4bdad8981.addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+        function geo_json_05e168673ceaf326d49b1f98ed2fc37a_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "red", "fillColor": "transparent", "fillOpacity": 0.1, "weight": 3};
+            }
+        }
+
+        function geo_json_05e168673ceaf326d49b1f98ed2fc37a_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_05e168673ceaf326d49b1f98ed2fc37a = L.geoJson(null, {
+                onEachFeature: geo_json_05e168673ceaf326d49b1f98ed2fc37a_onEachFeature,
+            
+                style: geo_json_05e168673ceaf326d49b1f98ed2fc37a_styler,
+            ...{
+}
+        });
+
+        function geo_json_05e168673ceaf326d49b1f98ed2fc37a_add (data) {
+            geo_json_05e168673ceaf326d49b1f98ed2fc37a
+                .addData(data);
+        }
+            geo_json_05e168673ceaf326d49b1f98ed2fc37a_add({"bbox": [105.7786326, 21.0176697, 105.8013534, 21.0418452], "features": [{"bbox": [105.7786326, 21.0176697, 105.8013534, 21.0418452], "geometry": {"coordinates": [[[105.7786326, 21.0245565], [105.7787077, 21.0236351], [105.7788365, 21.022874], [105.7790832, 21.0220628], [105.7794051, 21.0212817], [105.7798879, 21.0204905], [105.7804673, 21.0197194], [105.7822037, 21.0176697], [105.784204, 21.0190776], [105.7900697, 21.0232672], [105.7925613, 21.0250644], [105.793885, 21.0260158], [105.7942176, 21.0260753], [105.7976476, 21.0249094], [105.797701, 21.0251591], [105.7981656, 21.0265077], [105.7982838, 21.0267219], [105.7983286, 21.0268031], [105.7986025, 21.0271271], [105.7996397, 21.0282599], [105.8004068, 21.0291126], [105.8013534, 21.0302334], [105.8006044, 21.030813], [105.7995718, 21.0317769], [105.7981326, 21.0332112], [105.7973765, 21.033955], [105.7976529, 21.0355335], [105.7977644, 21.0364924], [105.7977528, 21.0375392], [105.7976838, 21.0390337], [105.7960137, 21.0388844], [105.7956182, 21.0392807], [105.7947014, 21.0393052], [105.7947095, 21.0377192], [105.7937663, 21.0377419], [105.7905004, 21.0403297], [105.7905006, 21.0404942], [105.7905008, 21.0407558], [105.7904806, 21.0412973], [105.7904551, 21.0414298], [105.7904034, 21.0416374], [105.7895166, 21.0416365], [105.7861868, 21.0416331], [105.7810068, 21.0418452], [105.7808771, 21.0398064], [105.7805985, 21.0368654], [105.7805736, 21.0366027], [105.7798595, 21.0323643], [105.7797453, 21.0316332], [105.7787077, 21.0255679], [105.7786326, 21.0245565]]], "type": "Polygon"}, "id": "0", "properties": {"addresstype": "suburb", "bbox_east": 105.8013534, "bbox_north": 21.0418452, "bbox_south": 21.0176697, "bbox_west": 105.7786326, "class": "boundary", "display_name": "Cau Giay Ward, H\u00e0 N\u1ed9i, Vietnam", "importance": 0.42633702479659524, "lat": 21.0310271, "lon": 105.7881335, "name": "Cau Giay Ward", "osm_id": 19335053, "osm_type": "relation", "place_id": 414717744, "place_rank": 12, "type": "administrative"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_05e168673ceaf326d49b1f98ed2fc37a.addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var marker_40d343ccf127e0841b6763dde26fd93f = L.marker(
+                [21.0338786, 105.7961075],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_c45e047e5f02bf7ceeee817977ef9869 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8b65b382316c3f090b654b652f1ca4d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_79a8f02e96061470e9e3e92310538ba1 = $(`<div id="html_79a8f02e96061470e9e3e92310538ba1" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03388, 105.79611         </div>         </div>`)[0];
+                popup_b8b65b382316c3f090b654b652f1ca4d.setContent(html_79a8f02e96061470e9e3e92310538ba1);
+            
+        
+
+        marker_40d343ccf127e0841b6763dde26fd93f.bindPopup(popup_b8b65b382316c3f090b654b652f1ca4d)
+        ;
+
+        
+    
+    
+            marker_40d343ccf127e0841b6763dde26fd93f.bindTooltip(
+                `<div>
+                     Ngân hàng BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_40d343ccf127e0841b6763dde26fd93f.setIcon(icon_c45e047e5f02bf7ceeee817977ef9869);
+            
+    
+            var marker_0da33a08196a8615aa858643a8239999 = L.marker(
+                [21.0347959, 105.7951581],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_490ec43ffa4762919c7bdeda461b1798 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a94cd483a6dc6a75c93812327cfab9a7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c8eaaba6570e5143ab63f3f4a06e02a7 = $(`<div id="html_c8eaaba6570e5143ab63f3f4a06e02a7" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Maritime Bank<br>             <b>Tọa độ:</b> 21.03480, 105.79516         </div>         </div>`)[0];
+                popup_a94cd483a6dc6a75c93812327cfab9a7.setContent(html_c8eaaba6570e5143ab63f3f4a06e02a7);
+            
+        
+
+        marker_0da33a08196a8615aa858643a8239999.bindPopup(popup_a94cd483a6dc6a75c93812327cfab9a7)
+        ;
+
+        
+    
+    
+            marker_0da33a08196a8615aa858643a8239999.bindTooltip(
+                `<div>
+                     Ngân hàng Maritime Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0da33a08196a8615aa858643a8239999.setIcon(icon_490ec43ffa4762919c7bdeda461b1798);
+            
+    
+            var marker_2d67a05f1b4054fa64965aaa94c1c0e3 = L.marker(
+                [21.0386996, 105.7921918],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_05da75de33e6622ad7fa2dff8297aa7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_07340b22bdcda5d7a5b842a5f5507830 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1752d04162cda9e315c618f1f2aa7d16 = $(`<div id="html_1752d04162cda9e315c618f1f2aa7d16" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Techcombank<br>             <b>Tọa độ:</b> 21.03870, 105.79219         </div>         </div>`)[0];
+                popup_07340b22bdcda5d7a5b842a5f5507830.setContent(html_1752d04162cda9e315c618f1f2aa7d16);
+            
+        
+
+        marker_2d67a05f1b4054fa64965aaa94c1c0e3.bindPopup(popup_07340b22bdcda5d7a5b842a5f5507830)
+        ;
+
+        
+    
+    
+            marker_2d67a05f1b4054fa64965aaa94c1c0e3.bindTooltip(
+                `<div>
+                     Ngân hàng Techcombank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2d67a05f1b4054fa64965aaa94c1c0e3.setIcon(icon_05da75de33e6622ad7fa2dff8297aa7e);
+            
+    
+            var marker_992df442762a395e0a8f4ce976cfd2e9 = L.marker(
+                [21.031385, 105.781951],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_cb11af8437b184b2c0304fa9976f4020 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_424ec42ed1b75173851daedaff5c57fc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6ff84f89dd110d95a10e629496390595 = $(`<div id="html_6ff84f89dd110d95a10e629496390595" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03139, 105.78195         </div>         </div>`)[0];
+                popup_424ec42ed1b75173851daedaff5c57fc.setContent(html_6ff84f89dd110d95a10e629496390595);
+            
+        
+
+        marker_992df442762a395e0a8f4ce976cfd2e9.bindPopup(popup_424ec42ed1b75173851daedaff5c57fc)
+        ;
+
+        
+    
+    
+            marker_992df442762a395e0a8f4ce976cfd2e9.bindTooltip(
+                `<div>
+                     Ngân hàng BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_992df442762a395e0a8f4ce976cfd2e9.setIcon(icon_cb11af8437b184b2c0304fa9976f4020);
+            
+    
+            var marker_91188e594e7fb6648436629153e8e6d4 = L.marker(
+                [21.0333815, 105.788673],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_9b3396626f6ef765c99880002f1e471c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe36e2f0c3955a2696ca4d330a37bae9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6814a7e0420e456ddd69111f6ffa1c20 = $(`<div id="html_6814a7e0420e456ddd69111f6ffa1c20" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Agribank<br>             <b>Tọa độ:</b> 21.03338, 105.78867         </div>         </div>`)[0];
+                popup_fe36e2f0c3955a2696ca4d330a37bae9.setContent(html_6814a7e0420e456ddd69111f6ffa1c20);
+            
+        
+
+        marker_91188e594e7fb6648436629153e8e6d4.bindPopup(popup_fe36e2f0c3955a2696ca4d330a37bae9)
+        ;
+
+        
+    
+    
+            marker_91188e594e7fb6648436629153e8e6d4.bindTooltip(
+                `<div>
+                     Ngân hàng Agribank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_91188e594e7fb6648436629153e8e6d4.setIcon(icon_9b3396626f6ef765c99880002f1e471c);
+            
+    
+            var marker_699cac6238e40093f11d23b95d3e42c6 = L.marker(
+                [21.0305889, 105.7874925],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_ae110ae1c382fc4cdff58c1bd550c798 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eadb3058ae02741b9a1848099b5b626e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e5550ca26d4c17008d3fb0cec0154618 = $(`<div id="html_e5550ca26d4c17008d3fb0cec0154618" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Vietcombank<br>             <b>Tọa độ:</b> 21.03059, 105.78749         </div>         </div>`)[0];
+                popup_eadb3058ae02741b9a1848099b5b626e.setContent(html_e5550ca26d4c17008d3fb0cec0154618);
+            
+        
+
+        marker_699cac6238e40093f11d23b95d3e42c6.bindPopup(popup_eadb3058ae02741b9a1848099b5b626e)
+        ;
+
+        
+    
+    
+            marker_699cac6238e40093f11d23b95d3e42c6.bindTooltip(
+                `<div>
+                     Ngân hàng Vietcombank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_699cac6238e40093f11d23b95d3e42c6.setIcon(icon_ae110ae1c382fc4cdff58c1bd550c798);
+            
+    
+            var marker_631839a87d4f5300d9a93669f84b67da = L.marker(
+                [21.0331593, 105.7885075],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_43310dde98269009c83f0f412f020ba4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1489c86c3ace8a60bd79ada1a1d8d4cc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5bbe5b94fd7d942abf1af5211e4b2109 = $(`<div id="html_5bbe5b94fd7d942abf1af5211e4b2109" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VPBank<br>             <b>Tọa độ:</b> 21.03316, 105.78851         </div>         </div>`)[0];
+                popup_1489c86c3ace8a60bd79ada1a1d8d4cc.setContent(html_5bbe5b94fd7d942abf1af5211e4b2109);
+            
+        
+
+        marker_631839a87d4f5300d9a93669f84b67da.bindPopup(popup_1489c86c3ace8a60bd79ada1a1d8d4cc)
+        ;
+
+        
+    
+    
+            marker_631839a87d4f5300d9a93669f84b67da.bindTooltip(
+                `<div>
+                     Ngân hàng VPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_631839a87d4f5300d9a93669f84b67da.setIcon(icon_43310dde98269009c83f0f412f020ba4);
+            
+    
+            var marker_0eb87158aec31f8a6560a8f674d30ea5 = L.marker(
+                [21.0310946, 105.7801647],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_f23f616da2cf56f2aeae17e8474fe9a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_294dc5a0984071d23cecff927b90a3e6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_966db152c9a8c42335926332043470e4 = $(`<div id="html_966db152c9a8c42335926332043470e4" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03109, 105.78016         </div>         </div>`)[0];
+                popup_294dc5a0984071d23cecff927b90a3e6.setContent(html_966db152c9a8c42335926332043470e4);
+            
+        
+
+        marker_0eb87158aec31f8a6560a8f674d30ea5.bindPopup(popup_294dc5a0984071d23cecff927b90a3e6)
+        ;
+
+        
+    
+    
+            marker_0eb87158aec31f8a6560a8f674d30ea5.bindTooltip(
+                `<div>
+                     Ngân hàng BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0eb87158aec31f8a6560a8f674d30ea5.setIcon(icon_f23f616da2cf56f2aeae17e8474fe9a3);
+            
+    
+            var marker_5384f369c9e0ef7eeb464e2a062b9351 = L.marker(
+                [21.0320897, 105.7882144],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_e02cc10d5123d3fd33289fd9395c8b6e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3cea4f1caf75d7fe88b5141afe62ae20 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_dd82b13a6c514b1de124d8dbdddfb414 = $(`<div id="html_dd82b13a6c514b1de124d8dbdddfb414" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> BIDV<br>             <b>Tọa độ:</b> 21.03209, 105.78821         </div>         </div>`)[0];
+                popup_3cea4f1caf75d7fe88b5141afe62ae20.setContent(html_dd82b13a6c514b1de124d8dbdddfb414);
+            
+        
+
+        marker_5384f369c9e0ef7eeb464e2a062b9351.bindPopup(popup_3cea4f1caf75d7fe88b5141afe62ae20)
+        ;
+
+        
+    
+    
+            marker_5384f369c9e0ef7eeb464e2a062b9351.bindTooltip(
+                `<div>
+                     Ngân hàng BIDV
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5384f369c9e0ef7eeb464e2a062b9351.setIcon(icon_e02cc10d5123d3fd33289fd9395c8b6e);
+            
+    
+            var marker_e906526036f5059c2f8cc26f076267dc = L.marker(
+                [21.0323801, 105.7883351],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_00c6545b72ce5d9822cf46dc91b7f2d4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e7af34e99fd15bc671c63d80eb48353 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cd0323f30b646d4672f5bb70c788119d = $(`<div id="html_cd0323f30b646d4672f5bb70c788119d" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> SHB<br>             <b>Tọa độ:</b> 21.03238, 105.78834         </div>         </div>`)[0];
+                popup_2e7af34e99fd15bc671c63d80eb48353.setContent(html_cd0323f30b646d4672f5bb70c788119d);
+            
+        
+
+        marker_e906526036f5059c2f8cc26f076267dc.bindPopup(popup_2e7af34e99fd15bc671c63d80eb48353)
+        ;
+
+        
+    
+    
+            marker_e906526036f5059c2f8cc26f076267dc.bindTooltip(
+                `<div>
+                     Ngân hàng SHB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e906526036f5059c2f8cc26f076267dc.setIcon(icon_00c6545b72ce5d9822cf46dc91b7f2d4);
+            
+    
+            var marker_e789fa733ea1f5454e00cb93071d9949 = L.marker(
+                [21.0307753, 105.7856019],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_c77f55ba8e30880c3f2c3ca168441aa0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53c18760c1b220002899ef9d668f4971 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b5c43492db0d05221634a5f16045d50f = $(`<div id="html_b5c43492db0d05221634a5f16045d50f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VietinBank<br>             <b>Tọa độ:</b> 21.03078, 105.78560         </div>         </div>`)[0];
+                popup_53c18760c1b220002899ef9d668f4971.setContent(html_b5c43492db0d05221634a5f16045d50f);
+            
+        
+
+        marker_e789fa733ea1f5454e00cb93071d9949.bindPopup(popup_53c18760c1b220002899ef9d668f4971)
+        ;
+
+        
+    
+    
+            marker_e789fa733ea1f5454e00cb93071d9949.bindTooltip(
+                `<div>
+                     Ngân hàng VietinBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e789fa733ea1f5454e00cb93071d9949.setIcon(icon_c77f55ba8e30880c3f2c3ca168441aa0);
+            
+    
+            var marker_7d83917180fb595d5e2a4a17f980e9ba = L.marker(
+                [21.0319395, 105.788732],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_ef0e38c58bf0a87857fed2218296addc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a50cd6eb8625adf8972f5fa1135817b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f4c181bb11ce0e7ecaef5b5659f6ade5 = $(`<div id="html_f4c181bb11ce0e7ecaef5b5659f6ade5" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Quân Đội<br>             <b>Tọa độ:</b> 21.03194, 105.78873         </div>         </div>`)[0];
+                popup_8a50cd6eb8625adf8972f5fa1135817b.setContent(html_f4c181bb11ce0e7ecaef5b5659f6ade5);
+            
+        
+
+        marker_7d83917180fb595d5e2a4a17f980e9ba.bindPopup(popup_8a50cd6eb8625adf8972f5fa1135817b)
+        ;
+
+        
+    
+    
+            marker_7d83917180fb595d5e2a4a17f980e9ba.bindTooltip(
+                `<div>
+                     Ngân hàng Quân Đội
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7d83917180fb595d5e2a4a17f980e9ba.setIcon(icon_ef0e38c58bf0a87857fed2218296addc);
+            
+    
+            var marker_82b3e6ced3fe7a5b5d0325347c28df07 = L.marker(
+                [21.0350814, 105.7894187],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_3cd74724831456f46d74748834881fe7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b658ccb2724e397a6ecc0f2da7c64c3d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c6726bfdaa9bf1a9a60bc1be75bdd2ec = $(`<div id="html_c6726bfdaa9bf1a9a60bc1be75bdd2ec" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Vikki Bank<br>             <b>Tọa độ:</b> 21.03508, 105.78942         </div>         </div>`)[0];
+                popup_b658ccb2724e397a6ecc0f2da7c64c3d.setContent(html_c6726bfdaa9bf1a9a60bc1be75bdd2ec);
+            
+        
+
+        marker_82b3e6ced3fe7a5b5d0325347c28df07.bindPopup(popup_b658ccb2724e397a6ecc0f2da7c64c3d)
+        ;
+
+        
+    
+    
+            marker_82b3e6ced3fe7a5b5d0325347c28df07.bindTooltip(
+                `<div>
+                     Ngân hàng Vikki Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_82b3e6ced3fe7a5b5d0325347c28df07.setIcon(icon_3cd74724831456f46d74748834881fe7);
+            
+    
+            var marker_376c93f57eb914c10ed4c94264fd6261 = L.marker(
+                [21.034448, 105.7963348],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_4666784cc894b544927e2108d8fb17e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ff50111fea424253c1aacdb3c45dc1ac = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_09c7e06ffe758820343f8de08071f64a = $(`<div id="html_09c7e06ffe758820343f8de08071f64a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> MB Bank<br>             <b>Tọa độ:</b> 21.03445, 105.79633         </div>         </div>`)[0];
+                popup_ff50111fea424253c1aacdb3c45dc1ac.setContent(html_09c7e06ffe758820343f8de08071f64a);
+            
+        
+
+        marker_376c93f57eb914c10ed4c94264fd6261.bindPopup(popup_ff50111fea424253c1aacdb3c45dc1ac)
+        ;
+
+        
+    
+    
+            marker_376c93f57eb914c10ed4c94264fd6261.bindTooltip(
+                `<div>
+                     Ngân hàng MB Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_376c93f57eb914c10ed4c94264fd6261.setIcon(icon_4666784cc894b544927e2108d8fb17e3);
+            
+    
+            var marker_6dfc8cb4170fce77fe61907ca1cd528c = L.marker(
+                [21.0349084, 105.7936892],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_234f9ac12cc511bdf0a2cbd85e36ba77 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_292f28f84cb0b0bbfcd3e4b78ef84876 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b0df95f881abd32dabc6ab5249110ad1 = $(`<div id="html_b0df95f881abd32dabc6ab5249110ad1" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VIB<br>             <b>Tọa độ:</b> 21.03491, 105.79369         </div>         </div>`)[0];
+                popup_292f28f84cb0b0bbfcd3e4b78ef84876.setContent(html_b0df95f881abd32dabc6ab5249110ad1);
+            
+        
+
+        marker_6dfc8cb4170fce77fe61907ca1cd528c.bindPopup(popup_292f28f84cb0b0bbfcd3e4b78ef84876)
+        ;
+
+        
+    
+    
+            marker_6dfc8cb4170fce77fe61907ca1cd528c.bindTooltip(
+                `<div>
+                     Ngân hàng VIB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6dfc8cb4170fce77fe61907ca1cd528c.setIcon(icon_234f9ac12cc511bdf0a2cbd85e36ba77);
+            
+    
+            var marker_3d6b0abec8fffeb664205e7a8c136a95 = L.marker(
+                [21.031169, 105.799989],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_43b35c24da82d15b7949341b062da19a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_211a586dd99ad869158d35eab615e8a5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e6241899d548f92f5ae2346178b07b69 = $(`<div id="html_e6241899d548f92f5ae2346178b07b69" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VIB<br>             <b>Tọa độ:</b> 21.03117, 105.79999         </div>         </div>`)[0];
+                popup_211a586dd99ad869158d35eab615e8a5.setContent(html_e6241899d548f92f5ae2346178b07b69);
+            
+        
+
+        marker_3d6b0abec8fffeb664205e7a8c136a95.bindPopup(popup_211a586dd99ad869158d35eab615e8a5)
+        ;
+
+        
+    
+    
+            marker_3d6b0abec8fffeb664205e7a8c136a95.bindTooltip(
+                `<div>
+                     Ngân hàng VIB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d6b0abec8fffeb664205e7a8c136a95.setIcon(icon_43b35c24da82d15b7949341b062da19a);
+            
+    
+            var marker_092a443af1ea683da219c3c2ab01b95d = L.marker(
+                [21.0258712, 105.78798],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_e5eb06e8070a010e51efdc22e832f473 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6cc40f7a2a25203b01d251cf40677722 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_435441ab822d4fe2dda5c7ad6444b4c7 = $(`<div id="html_435441ab822d4fe2dda5c7ad6444b4c7" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> ACB<br>             <b>Tọa độ:</b> 21.02587, 105.78798         </div>         </div>`)[0];
+                popup_6cc40f7a2a25203b01d251cf40677722.setContent(html_435441ab822d4fe2dda5c7ad6444b4c7);
+            
+        
+
+        marker_092a443af1ea683da219c3c2ab01b95d.bindPopup(popup_6cc40f7a2a25203b01d251cf40677722)
+        ;
+
+        
+    
+    
+            marker_092a443af1ea683da219c3c2ab01b95d.bindTooltip(
+                `<div>
+                     Ngân hàng ACB
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_092a443af1ea683da219c3c2ab01b95d.setIcon(icon_e5eb06e8070a010e51efdc22e832f473);
+            
+    
+            var marker_9bdeb4cd042dcad4bf11244f9e98a7e6 = L.marker(
+                [21.0324075, 105.7888379],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_8c1adde2d8a0c39b1795512b006aa9a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c2a361ead729b84d9248a114791019df = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c590f0ee53f71ad18b5e6b8c45f44816 = $(`<div id="html_c590f0ee53f71ad18b5e6b8c45f44816" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> Techcombank<br>             <b>Tọa độ:</b> 21.03241, 105.78884         </div>         </div>`)[0];
+                popup_c2a361ead729b84d9248a114791019df.setContent(html_c590f0ee53f71ad18b5e6b8c45f44816);
+            
+        
+
+        marker_9bdeb4cd042dcad4bf11244f9e98a7e6.bindPopup(popup_c2a361ead729b84d9248a114791019df)
+        ;
+
+        
+    
+    
+            marker_9bdeb4cd042dcad4bf11244f9e98a7e6.bindTooltip(
+                `<div>
+                     Ngân hàng Techcombank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9bdeb4cd042dcad4bf11244f9e98a7e6.setIcon(icon_8c1adde2d8a0c39b1795512b006aa9a2);
+            
+    
+            var marker_e29daa51bda9cbb26932a86c7777376a = L.marker(
+                [21.0299459, 105.7862976],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_030d12f9e74d3a6f2911b883b574028a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c63cade201351968073300b72bbb9785 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e1475a303aef55f48a8da227d3dd584f = $(`<div id="html_e1475a303aef55f48a8da227d3dd584f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> PG Bank<br>             <b>Tọa độ:</b> 21.02995, 105.78630         </div>         </div>`)[0];
+                popup_c63cade201351968073300b72bbb9785.setContent(html_e1475a303aef55f48a8da227d3dd584f);
+            
+        
+
+        marker_e29daa51bda9cbb26932a86c7777376a.bindPopup(popup_c63cade201351968073300b72bbb9785)
+        ;
+
+        
+    
+    
+            marker_e29daa51bda9cbb26932a86c7777376a.bindTooltip(
+                `<div>
+                     Ngân hàng PG Bank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e29daa51bda9cbb26932a86c7777376a.setIcon(icon_030d12f9e74d3a6f2911b883b574028a);
+            
+    
+            var marker_b1834605beaf340bae1e0d0f72b6446c = L.marker(
+                [21.0302106, 105.7859691],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_4a539bfc863cb6fcadac431781300864 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_48061f3158967ff946429b70c68d0648 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6e9567adf73f32ccf4533de6789723f0 = $(`<div id="html_6e9567adf73f32ccf4533de6789723f0" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VPBank<br>             <b>Tọa độ:</b> 21.03021, 105.78597         </div>         </div>`)[0];
+                popup_48061f3158967ff946429b70c68d0648.setContent(html_6e9567adf73f32ccf4533de6789723f0);
+            
+        
+
+        marker_b1834605beaf340bae1e0d0f72b6446c.bindPopup(popup_48061f3158967ff946429b70c68d0648)
+        ;
+
+        
+    
+    
+            marker_b1834605beaf340bae1e0d0f72b6446c.bindTooltip(
+                `<div>
+                     Ngân hàng VPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b1834605beaf340bae1e0d0f72b6446c.setIcon(icon_4a539bfc863cb6fcadac431781300864);
+            
+    
+            var marker_61e6cf6d6836a32ad58a85a778979368 = L.marker(
+                [21.020312, 105.7814553],
+                {
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var icon_62ef00e2f5d3d51026cd4876cccddabc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9f1ad54ff2a903a01160e1cd155be5eb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_23de30da2bc45e1d8c15524a8508c8b7 = $(`<div id="html_23de30da2bc45e1d8c15524a8508c8b7" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; font-size: 12px; min-width: 150px;">             <b style="color: #E74C3C; font-size: 14px;">🏦 Chi nhánh</b><br>             <hr style="margin: 5px 0;">             <b>Ngân hàng:</b> VPBank<br>             <b>Tọa độ:</b> 21.02031, 105.78146         </div>         </div>`)[0];
+                popup_9f1ad54ff2a903a01160e1cd155be5eb.setContent(html_23de30da2bc45e1d8c15524a8508c8b7);
+            
+        
+
+        marker_61e6cf6d6836a32ad58a85a778979368.bindPopup(popup_9f1ad54ff2a903a01160e1cd155be5eb)
+        ;
+
+        
+    
+    
+            marker_61e6cf6d6836a32ad58a85a778979368.bindTooltip(
+                `<div>
+                     Ngân hàng VPBank
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_61e6cf6d6836a32ad58a85a778979368.setIcon(icon_62ef00e2f5d3d51026cd4876cccddabc);
+            
+    
+            L.control.fullscreen(
+                {
+  "position": "topleft",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+        
+    
+            var locate_control_1109c9e3a04e0db87f1b2e0eca27f344 = L.control.locate(
+                {}
+            ).addTo(map_dc12af9099bd46beacf6cbef998dbe9f);
+            
+        
+    
+            var measure_control_8195f4b7f173dd393754393c97516c40 = new L.Control.Measure(
+                {
+  "position": "topleft",
+  "primaryLengthUnit": "meters",
+  "secondaryLengthUnit": "miles",
+  "primaryAreaUnit": "sqmeters",
+  "secondaryAreaUnit": "acres",
+});
+            map_dc12af9099bd46beacf6cbef998dbe9f.addControl(measure_control_8195f4b7f173dd393754393c97516c40);
+
+            // Workaround for using this plugin with Leaflet>=1.8.0
+            // https://github.com/ljagis/leaflet-measure/issues/171
+            L.Control.Measure.include({
+                _setCaptureMarkerIcon: function () {
+                    // disable autopan
+                    this._captureMarker.options.autoPanOnFocus = false;
+                    // default function
+                    this._captureMarker.setIcon(
+                        L.divIcon({
+                            iconSize: this._map.getSize().multiplyBy(2)
+                        })
+                    );
+                },
+            });
+
+        
+</script>
+</html>
